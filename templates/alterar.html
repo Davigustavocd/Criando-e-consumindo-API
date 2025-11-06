@@ -1,0 +1,8 @@
+<h2>Alterar Produto</h2>
+<form method="POST">
+  Descrição: <input type="text" name="descricao" value="{{ produto[1] }}"><br>
+  Preço Compra: <input type="number" step="0.01" name="precocompra" value="{{ produto[2] }}"><br>
+  Preço Venda: <input type="number" step="0.01" name="precovenda" value="{{ produto[3] }}"><br>
+  <input type="submit" value="Salvar alterações">
+</form>
+<a href="/produtos/listar">Voltar</a>
